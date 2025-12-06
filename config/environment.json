@@ -1,0 +1,22 @@
+{
+  "JAVA_HOME": "D:\\Environment\\Java\\Java17012",
+  "MAVEN_HOME": "D:\\Environment\\apache-maven-3.9.11",
+  "NODE_HOME": "",
+  "MYSQL": {
+    "basedir": "D:\\Environment\\mysql-8.4.7-winx64",
+    "datadir": "D:\\Environment\\mysql-8.4.7-winx64\\data",
+    "port": 3306
+  },
+  "REDIS": {
+    "exe": "D:\\Environment\\Redis\\redis-server.exe",
+    "port": 6379
+  },
+  "BACKEND": {
+    "cwd": ".\\S025源码\\back",
+    "port": 8081
+  },
+  "FRONTEND": {
+    "cwd": ".\\S025源码\\front",
+    "port": 8080
+  }
+}

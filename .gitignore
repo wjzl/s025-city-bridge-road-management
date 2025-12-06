@@ -1,0 +1,31 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs
+logs/
+S025源码/back/logs/
+
+# Dependencies & builds
+node_modules/
+S025源码/front/node_modules/
+dist/
+S025源码/front/dist/
+target/
+
+# Generated archives
+S025源码.zip
+
+# Local storage/uploads
+storage/
+
+# Maven
+.mvn/
+**/mvnw
+**/mvnw.cmd
+
+# Env
+.env
+.env.local
